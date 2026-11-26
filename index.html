@@ -247,7 +247,7 @@ button:active{transform:translate(2px,2px);box-shadow:2px 2px 0 rgba(0,0,0,.6)}
     <div class="power" title="칼 속도"><i></i></div>
     <div class="chg" aria-hidden="true"><svg viewBox="0 0 60 60"><circle class="cb" cx="30" cy="30" r="24"/><circle class="cf" cx="30" cy="30" r="24" pathLength="100"/></svg></div>
     <div class="keys"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd><span>걷기</span><kbd>Shift</kbd><span>막기</span><kbd>V</kbd><span>회전</span><kbd>Q</kbd><kbd>E</kbd><span>특수</span><kbd>R</kbd></div>
-    <div class="tpad"><div class="tz l"><i class="tst"><em class="ar u">▲</em><em class="ar l">◀</em><em class="ar r">▶</em><em class="ar d">▼</em><b></b></i><span class="d">이동 · 두 번 톡톡 = 특수 · 톡 후 휙 = 대시</span><span class="s">같은 방향 두 번 = 대시 · 가운데 두 번 = 특수</span></div><div class="tz r"><i class="tst"><b></b></i><span>무기 · 아래 대각선 끝 = 막기</span></div></div>
+    <div class="tpad"><div class="tz l"><i class="tst"><em class="ar u">▲</em><em class="ar l">◀</em><em class="ar r">▶</em><em class="ar d">▼</em><b></b></i><span class="d">이동 · 두 번 톡톡 = 특수 · 톡 후 휙 = 대시</span><span class="s">같은 방향 두 번 = 대시 · 가운데 두 번 = 특수</span></div><div class="tz r"><i class="tst"><b></b></i><span>무기 · 휙 쓸면 베기 · 톡 = 찌르기 · 아래 대각선 끝 = 막기</span></div></div>
   </div>
   <div class="view" id="v1">
     <div class="lbx t"></div><div class="lbx b"></div><div class="vig"></div><div class="imp"></div><div class="gray"></div><div class="hb"></div>
@@ -257,7 +257,7 @@ button:active{transform:translate(2px,2px);box-shadow:2px 2px 0 rgba(0,0,0,.6)}
     <div class="power" title="칼 속도"><i></i></div>
     <div class="chg" aria-hidden="true"><svg viewBox="0 0 60 60"><circle class="cb" cx="30" cy="30" r="24"/><circle class="cf" cx="30" cy="30" r="24" pathLength="100"/></svg></div>
     <div class="keys"><kbd>↑</kbd><kbd>←</kbd><kbd>↓</kbd><kbd>→</kbd><span>걷기</span><kbd>우Shift</kbd><span>막기</span><kbd>M</kbd><span>회전</span><kbd>,</kbd><kbd>.</kbd><span>특수</span><kbd>/</kbd></div>
-    <div class="tpad"><div class="tz l"><i class="tst"><em class="ar u">▲</em><em class="ar l">◀</em><em class="ar r">▶</em><em class="ar d">▼</em><b></b></i><span class="d">이동 · 두 번 톡톡 = 특수 · 톡 후 휙 = 대시</span><span class="s">같은 방향 두 번 = 대시 · 가운데 두 번 = 특수</span></div><div class="tz r"><i class="tst"><b></b></i><span>무기 · 아래 대각선 끝 = 막기</span></div></div>
+    <div class="tpad"><div class="tz l"><i class="tst"><em class="ar u">▲</em><em class="ar l">◀</em><em class="ar r">▶</em><em class="ar d">▼</em><b></b></i><span class="d">이동 · 두 번 톡톡 = 특수 · 톡 후 휙 = 대시</span><span class="s">같은 방향 두 번 = 대시 · 가운데 두 번 = 특수</span></div><div class="tz r"><i class="tst"><b></b></i><span>무기 · 휙 쓸면 베기 · 톡 = 찌르기 · 아래 대각선 끝 = 막기</span></div></div>
   </div>
   <div id="divider"></div>
   <div id="banner" hidden></div>
@@ -283,7 +283,7 @@ button:active{transform:translate(2px,2px);box-shadow:2px 2px 0 rgba(0,0,0,.6)}
   <section id="title">
     <div class="tin">
       <h1>AXIS</h1>
-      <p class="ver" id="ver">v0.33</p>
+      <p class="ver" id="ver">v0.34</p>
       <div class="cards">
         <article class="card p1">
           <img src="data:image/jpeg;base64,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" alt="1P 청기사: 남색 겉옷과 십자 방패를 든 강철 갑옷 기사">
@@ -408,6 +408,7 @@ button:active{transform:translate(2px,2px);box-shadow:2px 2px 0 rgba(0,0,0,.6)}
         <li>머리 위로 들자마자 바로 내려찍으면 최대 25</li><li>대각선 내려치기: W+D(또는 W+A)로 칼을 한쪽 어깨 위로 넘겼다가 S+A(또는 S+D)로 반대쪽 아래로 베기</li>
         <li>특수 공격은 체력 40 이하일 때만(몸에 오라가 생김), 한 번 쓰면 8초 뒤에 다시. 누르고 1초 뒤에 나가고, 그동안 상대 화면에 예고가 뜬다. 무기마다 다르다</li>
         <li>찌르기: 무기를 앞으로 겨눈 채 앞으로 대시(Shift+W 두 번 · 터치는 이동 조이스틱 ▲ 두 번 · 패드는 왼쪽 스틱 앞 + A), 폰 손잡이는 폰을 앞으로 짧게 내지르기. 찌르기가 나가면 화면에 '찌르기!'가 뜨고, 맞히면 '찌르기 몸통 -13'처럼 나온다</li>
+        <li>폰 손잡이 찌르기는 폰 길이 방향으로 짧게 내지르면 된다(전보다 약하게 내질러도 잡힌다). 옆으로 흔드는 건 찌르기가 아니다</li>
         <li>찌르기 세기는 휘두르는 빠르기와 상관없이 무기마다 정해져 있고 창이 가장 세다. 대시하며 찌르거나 폰으로 내지르면 더 세고, 투구에는 덜 들어간다</li>
         <li>찌르기는 방어를 뚫는다: 상대가 이미 막는 자세(막기 버튼, 폰을 눕혀 든 자세, 낮게 벌린 자세)이거나 방패를 들고 있을 때 찌르면 막히지 않고 들어가 치명타(1.8배)가 된다. 화면에 '치명타!'가 뜨고, 상대는 휘청이며 잠깐(약 1초) 막지 못한다</li>
         <li>창: 앞으로 겨눈 창끝에 상대가 걸어오거나 대시해 오면 가만히 있어도 찔린다('창끝'으로 표시)</li>
@@ -444,6 +445,15 @@ button:active{transform:translate(2px,2px);box-shadow:2px 2px 0 rgba(0,0,0,.6)}
         <li>들어온 쪽도 1P 키(WASD)와 2P 키를 모두 쓸 수 있고, 게임패드도 된다. 폰을 무기 손잡이로 쓰려면 온라인 창의 QR 코드를 폰으로 찍는다</li>
         <li>일시 정지는 방을 만든 쪽만 할 수 있다. 들어온 쪽은 경기 중에 Esc(터치는 ⏸, 게임패드는 Start)를 누르면 온라인 창이 열리고, 거기서 방을 나갈 수 있다</li>
         <li>게임은 방을 만든 컴퓨터에서 돌아가고, 들어온 쪽은 그 화면을 받아 본다. 들어온 쪽 화면은 받은 장면 사이를 이어 그려서 인터넷이 들쭉날쭉해도 부드럽게 움직이는 대신, 상대가 아주 조금(보통 0.04초쯤) 늦게 보인다. 회사나 학교 같은 일부 네트워크에서는 연결이 안 될 수 있다</li></ul>
+      <h3>검술 기술 (롱소드)</h3>
+      <ul><li>실제 중세 독일식 롱소드 검술의 기술들. 나오면 화면에 이름이 뜨고 조금 더 세다</li>
+        <li>존하우: 한쪽 어깨 위에서 대각선으로 내려베기. 무기끼리 부딪히면 상대 칼을 쳐내고 들어간다(1.1배)</li>
+        <li>쉴하우: 머리 위에서 곧게 내려베기. 머리 위 막기를 깨고 들어간다(1.1배)</li>
+        <li>나흐라이젠: 상대가 강공격하려고 칼을 젖히는 순간 먼저 치고 들어가기(1.3배)</li>
+        <li>두플리렌: 무기끼리 맞물린 직후(0.7초 안) 바로 머리를 치기(1.25배)</li>
+        <li>무티렌: 맞물린 상태에서 찌르기. 칼을 감아 넘겨 막기를 지나 낮게 찌른다(1.2배, 치명타는 아님). 폰은 맞물렸을 때 앞으로 내지르기</li>
+        <li>슈니트: 맞물린 채 바짝 붙어 있을 때 뒤로 대시(폰은 몸 쪽으로 당기기). 칼날을 대고 당겨 베어 막기와 상관없이 조금(5~11) 들어간다. 1.2초에 한 번</li>
+        <li>맞빈덴: 칼이 가운데서 맞물려 0.7초 버티면 힘겨루기. 무기를 상대 쪽으로 계속 밀수록(폰은 칼보다 앞서 밀수록), 스태미나가 많을수록 이긴다. 진 쪽은 칼이 밀려나 잠깐 빈틈</li></ul>
       <h3>방어</h3>
       <ul><li>무기가 부딪히는 순간 반대 방향으로 밀면 패링. 상대가 크게 휘청인다</li>
         <li>막는 자세와 방패를 계속 들고 있으면 찌르기에 뚫린다(치명타). 찌르기가 나오는 걸 보고 그때 막으면 보통처럼 막히고, 옆으로 대시해 피하거나 패링해도 된다</li>
@@ -463,6 +473,7 @@ button:active{transform:translate(2px,2px);box-shadow:2px 2px 0 rgba(0,0,0,.6)}
       <h3>터치</h3>
       <ul><li>혼자 할 때: 왼쪽 아래 이동, 오른쪽 아래 무기 조이스틱</li>
         <li>이동 조이스틱 같은 방향 두 번 = 대시(앞으로면 찌르기), 가운데 두 번 = 특수 공격</li>
+        <li>무기 쪽을 휙 쓸면 그 방향으로 크게 벤다: 왼쪽으로 쓸면 오른쪽에서 왼쪽으로, 아래로 쓸면 위에서 내려베기, 대각선도 된다. 무기 쪽을 톡 치면 찌르기. 천천히 끌면 전처럼 무기를 직접 움직인다</li>
         <li>무기 조이스틱을 아래 대각선 끝까지 당겨 버티면 막기. 활은 무기 조이스틱을 아래로 당겼다 놓으면 발사</li>
         <li>폰 손잡이: 칼을 몸 앞에 가로로 눕혀 들고 잠깐 멈추면 막기. 칼끝을 조금 올리면 위 막기, 조금 내리면 아래 막기. 몸 뒤로 많이 젖히면 강공격 준비</li>
         <li>둘이 한 폰으로: 엄지 댄 자리에 조이스틱이 생긴다. 두 번 톡톡 = 특수, 톡 후 휙 = 대시</li>
@@ -475,7 +486,13 @@ button:active{transform:translate(2px,2px);box-shadow:2px 2px 0 rgba(0,0,0,.6)}
   </section>
   <section id="notes" hidden aria-label="패치 노트">
     <div class="nin">
-      <div class="nhead"><h2>패치 노트 <small style="font-size:16px;color:var(--gold)">AXIS v0.33</small></h2><button type="button" id="notesClose">닫기</button></div>
+      <div class="nhead"><h2>패치 노트 <small style="font-size:16px;color:var(--gold)">AXIS v0.34</small></h2><button type="button" id="notesClose">닫기</button></div>
+      <h3>v0.34 · 11월 27일</h3>
+      <ul><li>검술 기술 추가(실제 롱소드 검술): 존하우 · 쉴하우 · 나흐라이젠 · 두플리렌 · 무티렌 · 슈니트 · 맞빈덴. 나오면 이름이 뜨고 조금 더 세다. 조작법의 '검술 기술'에 쓰는 법</li>
+        <li>터치 조작 개선: 무기 쪽을 휙 쓸면 그 방향으로 크게 베고(손가락 닿은 곳 어디든), 톡 치면 찌르기. 천천히 끌면 전처럼 직접 움직인다</li>
+        <li>폰 손잡이 손맛: 폰을 어떻게 쥐든 내려베기가 약해지지 않게(전에는 화면이 위를 보게 쥐고 내려베면 칼 옆면 판정으로 60%만 들어갔다). 손목으로 짧게 휘둘러도 제대로 들어가고, 맞힐 때 손에 오는 진동이 맞힌 만큼 세다</li>
+        <li>폰 동작 인식: 찌르기가 덜 세게 내질러도 잡히고, 옆으로 흔드는 건 찌르기로 안 잡힌다. 일부 폰처럼 중력 뺀 값을 안 주는 기기에서도 찌르기 · 당기기가 된다. 칼을 크게 뒤로 젖혀도 몸이 돌아가지 않게(117도 → 140도부터). 칼끝을 앞에 두고 가만히 있으면 틀어진 정면이 천천히 바로잡힌다</li>
+        <li>폰 손잡이: 맞물렸을 때 내지르기는 이제 무티렌(밀치기는 앞으로 걸어서), 당기기는 슈니트. 맞물리면 알림이 뜬다</li></ul>
       <h3>v0.33 · 11월 20일</h3>
       <ul><li>결정타 슬로 모션(철권처럼): 체력이 30 이하인 기사에게 끝장낼 만한 일격(머리 · 몸 · 팔다리, 베기와 찌르기)이 날아오면 맞기 직전부터 화면이 흑백이 되며 아주 느려지고(약 0.18배), 심장 소리와 관중의 탄성이 난다. 폰 손잡이는 맞는 쪽이 두근 진동</li>
         <li>막히거나 무기끼리 부딪치거나 빗나가거나 끝장나지 않으면 바로 원래 속도로 돌아온다. 끝장나면 원래 있던 마무리 슬로 모션과 다시보기로 이어진다. 한 번 나오면 2.5초 동안은 다시 안 나온다. 연습 · 튜토리얼, 기기에서 '동작 줄이기'를 켠 경우에는 안 나온다</li>
@@ -759,7 +776,7 @@ function runPad(code,p){
   document.body.classList.add('padmode');$('title').hidden=true;$('pad').hidden=false;
   $('padWho').textContent=(p?'2P 성전기사':'1P 청기사')+'의 무기 · 코드 '+code;
   const say=t=>{$('padStatus').textContent=t;};
-  let pvT=0,pvX=0,pvY=0,pvx=0,pvy=0,hzP=0,tnS=0,centerAt=0,salT=0,salSent=false,conn=null,sensing=false,yaw0=null,yaw=0,lastSend=0,gotEvent=false,lastJab=0,ang=null,lastMot=0,quiet=0,route='f',elPrev=0,lastPit=0,lift=0,lastPull=0,lastPush=0,inPull=false,pullMin=0,pullT0=0;const hv=[0,0,0],hp=[0,0,0];
+  let gLP=null,oriT=0,pvT=0,pvX=0,pvY=0,pvx=0,pvy=0,hzP=0,tnS=0,centerAt=0,salT=0,salSent=false,conn=null,sensing=false,yaw0=null,yaw=0,lastSend=0,gotEvent=false,lastJab=0,ang=null,lastMot=0,quiet=0,route='f',elPrev=0,lastPit=0,lift=0,lastPull=0,lastPush=0,inPull=false,pullMin=0,pullT0=0;const hv=[0,0,0],hp=[0,0,0];
   let devId='';try{devId=sessionStorage.getItem('kdId')||'';if(!devId){devId=Math.random().toString(36).slice(2,10);sessionStorage.setItem('kdId',devId);}}catch(_){devId=Math.random().toString(36).slice(2,10);}
   say('화면 기기에 연결하는 중…');let tries=0;
   const watchdog=()=>setTimeout(()=>{if(conn)return;tries++;if(tries<=3){say('연결이 늦어지고 있습니다. 다시 시도하는 중… ('+tries+'/3)');join();}else say('연결하지 못했습니다. 화면 기기와 같은 와이파이인지 확인하고 이 페이지를 새로 고치세요.');},9000);
@@ -834,7 +851,8 @@ function runPad(code,p){
       // the side angle is followed continuously, so going past straight behind does not jump to the other side
       let hz=Math.atan2(lf,route==='f'?Math.max(fw,0.001):fw);if(route==='f')hzP=hz;else{while(hz-hzP>PI)hz-=TAU;while(hz-hzP<-PI)hz+=TAU;hz=clamp(hz,-3.3,3.3);hzP=hz;}
       // turned past where the weapon can go: the view turns that way instead
-      tnS=Math.abs(hz)>2.05?Math.sign(hz)*clamp((Math.abs(hz)-2.05)/0.6,0,1):0;
+      tnS=Math.abs(hz)>2.45?Math.sign(hz)*clamp((Math.abs(hz)-2.45)/0.5,0,1):0;
+      {const tn=performance.now(),dt=clamp((tn-oriT)/1000,0,0.1);oriT=tn;if(route==='f'&&quiet>0.6&&Math.abs(hz)<0.26&&Math.abs(pit)<0.6)yaw0+=hz*Math.min(1,dt/6);}
       x=clamp(-hz/1.05,-2.4,2.4);y=clamp((pit-0.1)/0.95,-1.3,1.6);}
     $('padDot').style.transform='translate('+(clamp(x/2.2,-1,1)*50)+'%,'+(-clamp(y>0?y/3:y,-1,1)*50)+'%)';
     // how fast the aim moves (smoothed over a few readings): the screen leads the weapon by the delay it knows about
@@ -848,7 +866,9 @@ function runPad(code,p){
       conn.send({t:'o',x:+x.toFixed(3),y:+y.toFixed(3),vx:+pvx.toFixed(2),vy:+pvy.toFixed(2),tn:route==='top'?0:+tnS.toFixed(2),l:+lift.toFixed(2),e:[+(ex*cy+ey*sy).toFixed(2),+ez.toFixed(2),+(-ex*sy+ey*cy).toFixed(2)],h:[+(hp[0]*cy+hp[1]*sy).toFixed(3),+hp[2].toFixed(3),+(-hp[0]*sy+hp[1]*cy).toFixed(3)]});}
   }
   function onMot(e){ // a sharp push along the phone's length with little rotation is a thrust
-    const ac=e.acceleration,rr=e.rotationRate;if(!ac||ac.y==null)return;
+    let ac=e.acceleration;const rr=e.rotationRate,ag=e.accelerationIncludingGravity;
+    if((!ac||ac.y==null)&&ag&&ag.y!=null){if(!gLP)gLP=[ag.x||0,ag.y||0,ag.z||0];for(const [i,q] of [[0,'x'],[1,'y'],[2,'z']])gLP[i]+=((ag[q]||0)-gLP[i])*0.08;ac={x:(ag.x||0)-gLP[0],y:ag.y-gLP[1],z:(ag.z||0)-gLP[2]};}
+    if(!ac||ac.y==null)return;
     const rot=rr?Math.hypot(rr.alpha||0,rr.beta||0,rr.gamma||0):0,t=performance.now();
     // where the hand went in the last moment: acceleration turned into world axes and integrated with a quick fade,
     // so it tracks a lift, a drop or a reach but never drifts far
@@ -860,7 +880,7 @@ function runPad(code,p){
       const fv=Math.exp(-dt/(quiet>0.12?0.06:0.45)),fp=Math.exp(-dt/0.8);
       for(let i=0;i<3;i++){const a=Math.abs(w[i])<0.25?0:w[i];hv[i]=(hv[i]+a*dt)*fv;hp[i]=clamp((hp[i]+hv[i]*dt)*fp,-0.4,0.4);}
       lift=clamp((lift+hv[2]*dt)*Math.exp(-dt/7),-0.5,0.6);}
-    if(ac.y>10&&rot<270&&t-lastJab>600){lastJab=t;if(conn)conn.send({t:'th'});}
+    if(ac.y>8&&ac.y>1.1*Math.hypot(ac.x||0,ac.z||0)&&rot<300&&t-lastJab>550){lastJab=t;if(conn)conn.send({t:'th'});}
     // a quick pull back toward you along the phone (the bow): the stronger the pull, the stronger the shot; the stop at the end of a push forward does not count
     if(ac.y>8)lastPush=t;
     if(!inPull&&ac.y<-10&&rot<300&&t-lastPull>450&&t-lastPush>220){inPull=true;pullMin=ac.y;pullT0=t;} // the pull is measured to its peak, and the arrow goes as it ends
@@ -1645,7 +1665,7 @@ function attackCore(A,D,h){
       return;}
   }
   // hanging guard: a blow that comes near the guarding weapon is stopped; it costs the guard stamina and fails when exhausted
-  if(!thruG&&D.guard>0.5&&!D.thr&&!D.tired&&!WEAPONS[D.weapon].shield){const r=segSeg(pa.bA,pa.bB,pd.bA,pd.bB);
+  if(!thruG&&!(A.thr&&A.thr.mut)&&D.guard>0.5&&!D.thr&&!D.tired&&!WEAPONS[D.weapon].shield&&!((D.hg||0)>0.5&&techOf(A)==='schiel')){const r=segSeg(pa.bA,pa.bB,pd.bA,pd.bB);
     if(r[0]<0.24){const sp=bladeSpeed(A,r[1],h);
       if(sp>2.5&&A.blockCd<=0){A.blockCd=0.14;bounce(A,0.55,0.32);endThrust(A);A.st=Math.max(0,A.st-4);D.st=Math.max(0,D.st-7);D.stDelay=0.4;spendSta(D,4.5+sp*0.6);D.shake=Math.max(D.shake,0.3);A.shake=Math.max(A.shake,0.25);
         sparks(r[3],8+Math.floor(sp),'spark',2.6,0.022);quietT=0;sfx.clang(clamp(sp/12,0.3,1),A.weapon,D.weapon);buzz(A,35,'block');buzz(D,35,'block');popAt(A.i,r[3],'막힘','blk');heavyBlocked(A,D);if(WEAPONS[A.weapon].axe){A.hookT=0.7;A.hookOn='w';}if(WEAPONS[D.weapon].axe){D.hookT=0.7;D.hookOn='w';}if(LOG)LOG.push(['guard',A.i,+sp.toFixed(1)]);}
@@ -1667,14 +1687,21 @@ function attackCore(A,D,h){
   // a thrust is as strong as the weapon's point and the drive behind it (a dash or the phone driven forward, more than a poke from where one stands); the speed at contact only takes a little off one that arrives spent
   const f=braced?1:thrusting?(crit?1:0.72+0.28*clamp((sp-2)/4,0,1))*(A.thr.pw||1):Math.pow(clamp((sp-MINSP)/9,0,1.25),1.15); // braced: walking in (1.8 m/s) is a light wound, a dash (5.5) a deep one
   // a short flick counts for less than a full swing; a bare head and a wind-up do not fully stack; no blow exceeds 40
-  const travel=thrusting||braced?1:clamp(0.35+0.65*A.trav/1.3,0.35,1);
+  // (a phone's short wrist flick is a real blow: it counts for more than a nudge of the keys)
+  const travel=thrusting||braced?1:A.phLive?clamp(0.55+0.45*A.trav/0.9,0.55,1):clamp(0.35+0.65*A.trav/1.3,0.35,1);
   let edgeF=1;if(A.phLive&&A.phone&&A.phone.e&&A.weapon===0&&!thrusting){const v=bladeVel(A,best.s,h),vp=sub(v,mulS(pa.dir,dot(v,pa.dir))),ep=sub(A.edge,mulS(pa.dir,dot(A.edge,pa.dir)));
-    if(len(vp)>0.5&&len(ep)>0.1)edgeF=0.6+0.55*Math.abs(dot(norm(vp),norm(ep)));} // phone only: striking with the edge beats striking with the flat
+    if(len(vp)>0.5&&len(ep)>0.1)edgeF=0.92+0.2*Math.abs(dot(norm(vp),norm(ep)));} // phone only: the edge leading is a little better than the flat (however the phone is held, no blow is ruined by it)
   const bareLimb=!L&&((pn==='arm'&&!D.armArmor)||(pn==='leg'&&!D.legArmor)||(pn==='shoulder'&&!D.shArmor))?1.6:1;
   const chop=!thrusting&&!braced&&A.wDir==='o',quick=chop&&A.charge<0.9; // an overhead chop thrown without holding the wind-up
   // a helmet turns a point more than it turns a blow; a bare face does not
-  const dmg=Math.min(quick?25:ctr>1?60:40,Math.round(thrusting?ctr*w.tk*f*bareLimb*(A.thr.fl?(A.thr.big?1.25:0.42):1)*(bare?2:pn==='head'?1.4:part.m)*(crit?CRIT:1)
-    :ctr*11*f*bareLimb*(bare?2.2:part.m)*w.dmg*(braced?w.thr*(w.thrN||1):best.s>=w.head?1:w.shaft)*(braced?1:1+(A.wDir==='s'?0.85:0.6)*A.charge*(bare?0.4:1))*travel*edgeF));if(dmg<2)return;
+  // 무티렌: a thrust from the bind; 두플리렌: straight back in at the head after the blades met; 나흐라이젠: into a wind-up; 존하우 / 쉴하우 by their line
+  let techF=1,tech=null;{const tk=thrusting||braced?null:techOf(A);
+    if(thrusting&&A.thr.mut){techF=1.2;tech='무티렌';}
+    else if(!thrusting&&!braced&&pn==='head'&&time-(A.bindAt||-9)<0.7){techF=1.25;tech='두플리렌';}
+    else if(!thrusting&&!braced&&!D.sp&&D.tipSp<5&&((D.wind||0)>0.5||(D.charge||0)>0.3)){techF=1.3;tech='나흐라이젠';}
+    else if(tk==='zorn'){techF=1.1;tech='존하우';}else if(tk==='schiel'){techF=1.1;tech='쉴하우';}}
+  const dmg=Math.min(quick?25:ctr>1?60:40,Math.round(techF*(thrusting?ctr*w.tk*f*bareLimb*(A.thr.fl?(A.thr.big?1.25:0.42):1)*(bare?2:pn==='head'?1.4:part.m)*(crit?CRIT:1)
+    :ctr*11*f*bareLimb*(bare?2.2:part.m)*w.dmg*(braced?w.thr*(w.thrN||1):best.s>=w.head?1:w.shaft)*(braced?1:1+(A.wDir==='s'?0.85:0.6)*A.charge*(bare?0.4:1))*travel*edgeF)));if(dmg<2)return;
   const isArm=pn==='arm';D.hp=Math.max(0,D.hp-dmg);if(!thrusting&&!braced&&A.charge>0.05&&!A.sp){A.charge=0;A.chRel=true;}quietT=0;if(dmg>=15&&!REDUCED){A.zoom=1;D.zoom=1;}bleed(D,best.pt,dmg);if(ctr>1){A.counter=0;popMid(A.i,'반격 성공!','big',0.6);if(LOG)LOG.push(['counter',A.i,dmg]);}if(isArm){A.armCd=0.45;A.vx*=0.85;A.vy*=0.85;}else{A.hitCd=A.thr&&A.thr.fl?0.1:0.5;A.armCd=0.3;A.vx*=0.3;A.vy*=0.3;}endThrust(A);
   // the harder the hit, the longer the pause, the push and the shake
   const big=dmg>=20;
@@ -1685,8 +1712,9 @@ function attackCore(A,D,h){
   A.crowd=Math.min(100,A.crowd+dmg*1.3);
   freeze=Math.min(0.16,0.03+dmg*0.0042);if(big&&!REDUCED){slowT=0.22;slowS=0.45;}
   sparks(best.pt,5+Math.floor(dmg/5),'steel',2+dmg*0.04,0.02);sparks(best.pt,3+Math.floor(dmg/3),'red',2.4+dmg*0.04,0.028);sparks(best.pt,3,'hot',3,0.018);
-  buzz(D,big?[60+dmg*6,40,120]:60+dmg*6,'hurt',dmg);buzz(A,big?[60,30,80]:50,'hit',dmg);A.buzzT=0.25;sfx.hit(clamp(dmg/36,0.25,1),big);if(big)crowdEv('cheer',clamp(dmg/40,0.5,1));
+  buzz(D,big?[60+dmg*6,40,120]:60+dmg*6,'hurt',dmg);buzz(A,big?[70+dmg*2,30,90]:35+dmg*2.4,'hit',dmg);A.buzzT=0.25;sfx.hit(clamp(dmg/36,0.25,1),big);if(big)crowdEv('cheer',clamp(dmg/40,0.5,1));
   popAt(A.i,best.pt,(crit?'':thrusting?'찌르기 ':braced?'창끝 ':'')+(bare?'맨머리':part.n)+' -'+dmg+(practice?' · '+(braced?brace:sp).toFixed(1)+'m/s':''),big||crit?'dmg big':'dmg');popFix(D.i,'-'+dmg+' '+part.n+(crit?' (치명타)':thrusting?' (찌르기)':braced?' (창끝)':''));
+  if(tech){if(tech!=='무티렌')popMid(A.i,tech+'!','act',0.9);A.crowd=Math.min(100,A.crowd+8);if(LOG)LOG.push(['tech',A.i,tech,dmg]);}
   if(crit)guardBroken(A,D,best.pt,dmg);
   if(LOG)LOG.push(['hit',A.i,pn,dmg,+sp.toFixed(1),crit?'crit':thrusting?'thrust':braced?'brace':'swing']);
   // armour comes off first; a real cut on the bare part then takes it clean off and the blade carries through
@@ -1751,7 +1779,7 @@ function clashCheck(h){
   // bouncing a weapon back must not leave them crossed either
   if(poseDirty){computePose(K[0]);computePose(K[1]);poseDirty=false;if(!(K[0].armOff||K[1].armOff||K[0].dis||K[1].dis||K[0].dead||K[1].dead||K[0].weapon===4||K[1].weapon===4||pierceOn()))crossFix(h);}
 }
-const pierceOn=()=>K.some(k=>k.thr&&k.thr.pierce&&k.thr.t<=0.3);
+const pierceOn=()=>K.some(k=>k.thr&&(k.thr.pierce||k.thr.mut)&&k.thr.t<=0.3);
 function clashCore(h){
   if(K[0].armOff||K[1].armOff||K[0].dis||K[1].dis||K[0].weapon===4||K[1].weapon===4){clashSide=0;return;}
   if(pierceOn()){clashSide=sideOf()[0];clashD=segSeg(K[0].pose.bA,K[0].pose.bB,K[1].pose.bA,K[1].pose.bB)[0];return;} // a thrust going through a guard passes the weapon in it
@@ -1766,13 +1794,19 @@ function clashCore(h){
   const cf=crossFix(h),crossed=cf===1;
   if(crossed)closing=true; // put back where they were: it counts as contact
   else if(cf===2){a=K[0].pose;b=K[1].pose;r=segSeg(a.bA,a.bB,b.bA,b.bB);closing=r[0]<prevD-1e-6;clashD=r[0];s0=bladeSpeed(K[0],r[1],h);s1=bladeSpeed(K[1],r[2],h);rel=s0+s1;appr=apprOf();}
-  if(r[0]>0.13&&!crossed)return;K[0].bindT=K[1].bindT=0.2;for(const k of K)if(WEAPONS[k.weapon].axe){k.hookT=0.7;k.hookOn='w';} // the axe is on the other weapon: it can be hookedfor(const k of K)if(k.phLive&&k.bindHint<=0){k.bindHint=5;popFix(k.i,'맞물림! 폰을 앞으로 밀어라');}
+  if(r[0]>0.13&&!crossed){bindHold=0;return;}K[0].bindT=K[1].bindT=0.2;K[0].bindAt=K[1].bindAt=time;for(const k of K)if(WEAPONS[k.weapon].axe){k.hookT=0.7;k.hookOn='w';} // the axe is on the other weapon: it can be hooked
+  for(const k of K)if(k.phLive&&!k.cpu&&time>(k.bindHint||0)){k.bindHint=time+12;popFix(k.i,'맞물림! 찌르면 무티렌 · 당기면 슈니트');}
   rattleT-=h;if(rattleT<=0){rattleT=0.09;buzz(K[0],45,'bind');buzz(K[1],45,'bind');}
   // weapons are solid to each other: the quicker one pushes the other along in front of it, equal ones lock
   if(clashCd>0||rel<2.8||K[0].carryT>0||K[1].carryT>0||K[0].limpT>0||K[1].limpT>0){if(closing){const y0=K[0].carryT>0||K[0].limpT>0,y1=K[1].carryT>0||K[1].limpT>0,f=y0&&!y1?K[1]:y1&&!y0?K[0]:s0>s1?K[0]:K[1],sl=K[1-f.i],hi=Math.max(s0,s1),lo=Math.min(s0,s1);
       if(!crossed&&(sl.carryT>0||sl.limpT>0||hi>lo*1.5+0.3)){sl.carryT=0.14;sl.limpT=0.35;
         const v=bladeVel(f,f===K[0]?r[1]:r[2],h),rx=Math.cos(sl.yaw),rz=-Math.sin(sl.yaw);sl.vx=(v[0]*rx+v[2]*rz)*1.05;sl.vy=v[1]*1.05;f.vx*=0.985;f.vy*=0.985;}
       else{poseDirty=true;for(const k of K)if(appr[k.i]){k.ax=k.pax;k.ay=k.pay;k.vx*=-0.15;k.vy*=-0.15;}
+        bindHold+=h;if(bindHold>0.7&&!K[0].dead&&!K[1].dead){bindHold=-0.8;const sc=K.map(k=>(k.cpu?0.45+0.12*aiLv:k.phLive?clamp(k.strain*1.6,0,1):clamp(Math.hypot(k.in[0],k.in[1]),0,1))*0.6+clamp(k.st/STMAX,0,1)*0.3+rnd()*0.2),
+            W=sc[0]>=sc[1]?K[0]:K[1],L=K[1-W.i];
+          L.vx=(L.ax>=W.ax?1:-1)*5.5;L.vy=-2.5;L.limpT=0.45;L.carryT=0.25;L.stun=Math.max(L.stun,0.35);L.hitCd=Math.max(L.hitCd,0.3);L.armCd=Math.max(L.armCd,0.3);L.st=Math.max(0,L.st-10);clashCd=0.3;
+          sparks(r[3],8,'spark',2.4,0.022);sfx.clang(0.6,W.weapon,L.weapon);buzz(W,[30,20,60],'parry');buzz(L,[70,30,50],'beaten');W.crowd=Math.min(100,W.crowd+12);
+          popMid(W.i,'맞빈덴: 이겼다! 지금 쳐라','big',0.6);popFix(L.i,'바인딩에서 밀렸다');if(LOG)LOG.push(['tech',W.i,'맞빈덴',0]);}
         // locked weapons: stepping in shoves the other knight back and off balance
         for(const k of K){const o=K[1-k.i],pk=pushOf(k),po=pushOf(o);if(pk>0.5&&k.shoveCd<=0&&k.st>15&&!(po>pk-0.3&&o.shoveCd<=0&&o.st>15)){k.shoveCd=1.2;k.st-=15;knock(k,o,2.6);dust(o,9);sandCloud(o.x,o.z,5,0.3,0.24,0.9);o.stag=Math.max(o.stag,0.4);o.flinch=0.6;poseDirty=true;o.shake=0.8;
             quietT=0;sfx.block(0.8);buzz(o,[60,40,90],'block');buzz(k,30,'block');popAt(k.i,r[3],'밀치기','big');popFix(o.i,'밀렸다');if(LOG)LOG.push(['shove',k.i]);break;}}}}
@@ -1788,9 +1822,11 @@ function clashCore(h){
     sparks(r[3],16,'hot',3.4,0.022);sparks(r[3],10,'spark',3,0.025);P.crowd=Math.min(100,P.crowd+25);sfx.parry();crowdEv('ooh',spc?1:0.7);buzz(V,[120,50,220],'beaten');buzz(P,[30,30,30],'parry');
     popAt(P.i,r[3],spc?'특수 패링!':'패링!','big');popFix(V.i,spc?'크게 휘청':'휘청');if(spc)popMid(P.i,'반격 기회! 다음 공격이 세진다','big',0.6);if(LOG)LOG.push([spc?'sparry':'parry',P.i]);return;}
   const fast=s0>s1?K[0]:K[1],slow=K[1-fast.i],sf=Math.max(s0,s1),ss=Math.min(s0,s1);
-  if(slow.guard>0.5&&!slow.thr&&!WEAPONS[slow.weapon].shield){ // a hanging guard stops the blow outright
+  const ftk=techOf(fast);
+  if(slow.guard>0.5&&!slow.thr&&!WEAPONS[slow.weapon].shield&&!((slow.hg||0)>0.5&&ftk==='schiel')){ // a hanging guard stops the blow outright
     bounce(fast,0.55,0.32);endThrust(fast);fast.st=Math.max(0,fast.st-4);clashCd=0.14;quietT=0;spendSta(slow,4.5+sf*0.6);popAt(fast.i,r[3],'막힘','blk');heavyBlocked(fast,slow);buzz(fast,35,'block');buzz(slow,35,'block');
-  }else if(sf>ss*1.7+1){ // a fast weapon beats a slow one aside and keeps going, weaker
+  }else if(sf>ss*1.7+1||ftk&&sf>ss*1.15){ // a fast weapon beats a slow one aside and keeps going, weaker (a 존하우 or 쉴하우 takes the bind with less)
+    if(ftk){popMid(fast.i,ftk==='zorn'?'존하우! 칼을 쳐냈다':'쉴하우! 막기를 깼다','act',0.9);if(LOG)LOG.push(['tech',fast.i,ftk==='zorn'?'존하우':'쉴하우',0]);}
     const v=bladeVel(fast,fast===K[0]?r[1]:r[2],h),rx=Math.cos(slow.yaw),rz=-Math.sin(slow.yaw);
     slow.vx=(v[0]*rx+v[2]*rz)*1.3;slow.vy=v[1]*1.3;slow.stun=Math.max(slow.stun,0.18);slow.limpT=0.4;slow.carryT=0.3;{const keep=0.3+0.35*fast.charge;poseDirty=true;fast.ax=fast.pax;fast.ay=fast.pay;fast.vx*=keep;fast.vy*=keep;}buzz(fast,45,'clash');buzz(slow,[70,30,50],'beaten');clashCd=0.1;{const fw=WEAPONS[fast.weapon],real=fast.weapon===1?Math.min(sf,14):Math.min(sf,Math.hypot(fast.vx,fast.vy)/(0.3+0.35*fast.charge)*fw.b*1.1+1),F=real*(0.4+0.6*fw.dmg)*(1+0.4*fast.charge); // only a real, deliberate swing counts, not a weapon that was itself knocked about
       if(F>=DISARM_F&&fast.stag<=0&&fast.stun<=0&&fast.limpT<=0)disarm(fast,slow,r[3]);} // the stronger blow wins but is checked and loses most of its speed // knocked ahead of the blow, never passed through
@@ -2005,7 +2041,10 @@ function step(h){
     const ph=k.phone&&!k.cpu&&!k.dead&&state!=='ko'&&performance.now()-k.phone.last<700?k.phone:null;
     // quick step: a short hop in the tapped direction, on a cooldown
     if(k.qsReq){const d=k.qsReq;k.qsReq=null;if(fight&&k.qsCd<=0&&!k.dead&&!k.legOff&&k.stag<=0&&k.stun<=0){k.qsCd=0.8;const f=d==='u'?1:d==='d'?-1:0,s=d==='r'?1:d==='l'?-1:0;
-        k.lastQs=d;k.kvx+=(-Math.sin(k.yaw)*f+Math.cos(k.yaw)*s)*5.5;k.kvz+=(-Math.cos(k.yaw)*f-Math.sin(k.yaw)*s)*5.5;sfx.tick();dust(k,7);{const bx=k.kvx,bz=k.kvz,bl=Math.hypot(bx,bz)||1;sandCloud(k.x-bx/bl*0.25,k.z-bz/bl*0.25,5,0.25,0.22,0.9,[-bx/bl,-bz/bl]);}spendSta(k,2.5);if(d==='u'&&!k.cpu&&w.shield&&k.shieldOn&&k.guard>0.4)k.bashReq=true;else if(d==='d'&&!k.cpu&&w.axe&&k.hookT>0)k.hookReq=0.75;else if(d==='u'&&!k.cpu&&k.weapon!==4&&k.charge<0.3&&k.guard<0.5&&Math.abs(k.ax)<0.9&&k.ay>-0.6&&k.ay<1.4)k.thrustReq=thrustDir(k);}}
+        k.lastQs=d;k.kvx+=(-Math.sin(k.yaw)*f+Math.cos(k.yaw)*s)*5.5;k.kvz+=(-Math.cos(k.yaw)*f-Math.sin(k.yaw)*s)*5.5;sfx.tick();dust(k,7);{const bx=k.kvx,bz=k.kvz,bl=Math.hypot(bx,bz)||1;sandCloud(k.x-bx/bl*0.25,k.z-bz/bl*0.25,5,0.25,0.22,0.9,[-bx/bl,-bz/bl]);}spendSta(k,2.5);if(d==='u'&&!k.cpu&&w.shield&&k.shieldOn&&k.guard>0.4)k.bashReq=true;else if(d==='d'&&!k.cpu&&w.axe&&k.hookT>0)k.hookReq=0.75;else if(d==='d'&&!k.cpu&&k.weapon!==4&&(k.bindT>0||time-(k.bindAt||-9)<0.35))k.slReq=true;else if(d==='u'&&!k.cpu&&k.weapon!==4&&k.charge<0.3&&k.guard<0.5&&Math.abs(k.ax)<0.9&&k.ay>-0.6&&k.ay<1.4)k.thrustReq=thrustDir(k);}}
+    if(k.cutCd>0)k.cutCd-=h;if(k.slReq){k.slReq=false;if(fight)schnitt(k,o);}
+    if(k.swReq){const r=k.swReq;k.swReq=null;if(!k.dead&&!k.dis&&k.stag<=0&&!k.thr&&!k.sp&&k.weapon!==4&&!ph){const hv=Math.sqrt(clamp(1100/w.pk,1,1.8));
+      k.sw={a:[clamp(-r[0]*1.35,-1.5,1.5),clamp(-r[1]*1.15+0.35,-0.7,1.7)],b:[clamp(r[0]*1.25,-1.5,1.5),clamp(r[1]*0.95+0.1,-0.8,1.4)],t:0,W:0.1*hv,T:clamp(0.2/(r[2]||1),0.12,0.24)*hv};}}
     // shield bash: the shield is driven forward a short way; whatever it meets in front is knocked back and off balance
     if(k.bashReq){k.bashReq=false;if(fight&&w.shield&&k.shieldOn&&!k.bash&&k.bashCd<=0&&!k.dead&&!k.dis&&k.stag<=0&&k.stun<=0&&k.sta>8&&!k.sp&&k.tele<=0){k.bash={t:0,hit:false};k.bashCd=1.0;spendSta(k,7);k.kvx+=-Math.sin(k.yaw)*2.6;k.kvz+=-Math.cos(k.yaw)*2.6;sfx.thrust();dust(k,5);}}
     if(k.bash){const B=k.bash;B.t+=h;k.bashP=B.t<0.1?B.t/0.1*0.3:Math.max(0,0.3*(1-(B.t-0.1)/0.22));
@@ -2016,7 +2055,7 @@ function step(h){
     if(k.hookReq){const pw=k.hookReq;k.hookReq=0;if(fight&&w.axe&&k.hookT>0&&k.hookCd<=0&&!k.dead&&!k.dis&&!k.armOff&&k.stag<=0&&!o.dead){k.hookCd=2.2;k.hookT=0;doHook(k,o,pw);}}
     // thrust: thrust key (aimed with the held direction)
     if(k.thrustReq&&w.shield&&k.shieldOn&&k.guard>0.4){k.bashReq=true;k.thrustReq=null;} // the shield is up: pushing forward drives the shield, not the sword
-    if(k.thrustReq){if(fight&&k.weapon!==4&&!k.thr&&k.thrCd<=0&&k.st>8&&k.stun<=0&&k.stag<=0&&!k.dead&&!k.dis){const t=k.thrustReq==='p'&&ph?[ph.tx,ph.ty]:THRUST_AIM[k.thrustReq]||THRUST_AIM.c,fwd=-(k.kvx*Math.sin(k.yaw)+k.kvz*Math.cos(k.yaw));k.thr={t:0,w:0,tx:t[0],ty:t[1],pw:fwd>2.5||k.thrustReq==='p'?1.12:0.85,pierce:o.guard>0.5&&!o.dead};k.st=Math.max(0,k.st-12*w.st);k.stDelay=0.5;spendSta(k,4);sfx.thrust();if(!k.cpu){popMid(k.i,'찌르기!','act',0.8);buzz(k,22,'thrust');}}k.thrustReq=null;}
+    if(k.thrustReq){if(fight&&k.weapon!==4&&!k.thr&&k.thrCd<=0&&k.st>8&&k.stun<=0&&k.stag<=0&&!k.dead&&!k.dis){const t=k.thrustReq==='p'&&ph?[ph.tx,ph.ty]:THRUST_AIM[k.thrustReq]||THRUST_AIM.c,fwd=-(k.kvx*Math.sin(k.yaw)+k.kvz*Math.cos(k.yaw)),mut=!o.dead&&(k.bindT>0||time-(k.bindAt||-9)<0.45);k.thr={t:0,w:0,tx:t[0],ty:mut?Math.min(t[1],0.05):t[1],pw:fwd>2.5||k.thrustReq==='p'?1.12:0.85,pierce:!mut&&o.guard>0.5&&!o.dead,mut};k.st=Math.max(0,k.st-12*w.st);k.stDelay=0.5;spendSta(k,4);sfx.thrust();if(!k.cpu){popMid(k.i,k.thr.mut?'무티렌!':'찌르기!','act',0.8);buzz(k,22,'thrust');}}k.thrustReq=null;}
     let inm=Math.hypot(k.in[0],k.in[1]);
     // special attack: one per weapon, on a cooldown
     if(k.spReq){k.spReq=false;if(fight&&!spOk(k)&&!k.dead&&k.spMsg<=0){k.spMsg=1.5;popFix(k.i,'특수 공격은 체력 '+SP_HP+' 이하에서만');}
@@ -2059,6 +2098,12 @@ function step(h){
       if(k.tbl){}else if(Math.abs(k.in[0])>0.3)k.blkS=k.in[0]>0?1:-1;else if(!k.blkS)k.blkS=k.ax<0?-1:1;
       const Kb=w.pk*0.2*(k.stun>0?0.5:1)*(k.carryT>0?0.12:1),Cb=2*Math.sqrt(Kb);
       k.vx+=((k.blkS*0.75-k.ax)*Kb-k.vx*Cb)*h;k.vy+=((-0.65-k.ay)*Kb-k.vy*Cb)*h;
+    }else if(k.sw&&!ph){const S=k.sw;S.t+=h;const g=(k.stun>0?0.55:1)*(k.tired?0.6:1)*(k.carryT>0?0.12:1)*(1-Math.min(0.4,k.armHurt/40)),Ks=w.pk*1.4*g,C=2*Math.sqrt(Ks);
+      let tx=S.a[0],ty=S.a[1],tvx=0,tvy=0;if(S.t<=S.W){k.hitCd=Math.max(k.hitCd,0.02);k.armCd=Math.max(k.armCd,0.02);} // drawing back does not strike
+      if(S.t>S.W){const u=Math.min(1,(S.t-S.W)/S.T);tx=S.a[0]+(S.b[0]-S.a[0])*u;ty=S.a[1]+(S.b[1]-S.a[1])*u;if(u<1){tvx=(S.b[0]-S.a[0])/S.T;tvy=(S.b[1]-S.a[1])/S.T;}}
+      k.vx+=((tx-k.ax)*Ks+(tvx*g-k.vx)*C)*h;k.vy+=((ty-k.ay)*Ks+(tvy*g-k.vy)*C)*h;
+      {const vm=w.acc/w.damp*3.2*(k.tired?0.6:1),sp=Math.hypot(k.vx,k.vy);if(sp>vm){k.vx*=vm/sp;k.vy*=vm/sp;}}
+      if(S.t>S.W+S.T+0.08||k.stag>0||k.dead||k.dis||k.thr||k.sp)k.sw=null;
     }else if(ph){k.mv=[clamp(k.mv[0]+ph.mx,-1,1),clamp(k.mv[1]+ph.my,-1,1)]; // the weapon chases where the phone points; a heavier weapon lags more
       const g=(w.shield&&k.guard>0.5?0.7:1)*(k.stag>0?0.15:k.stun>0?0.55:1)*(k.tired?0.5:1)*(k.carryT>0?0.12:1)*(1-Math.min(0.4,k.armHurt/40)),Ks=w.pk*g*1.5,C=2*Math.sqrt(Ks);
       const pvx=(ph.vx||0)*0.7,pvy=(ph.vy||0)*0.7,ld=clamp(((ph.rtt>0?ph.rtt/2:0)+5)/1000,0,0.05)+clamp((performance.now()-ph.last)/1000,0,0.02);
@@ -2160,7 +2205,7 @@ function step(h){
       if(f[1]<0.08)f[1]=0.08;computePose(k);}
     if(k.weapon!==1&&k.pose.bB[1]<0.03&&k.pose.bB[1]<k.pbB[1]&&!k.dead){k.ax=k.pax;k.ay=k.pay;k.vx*=-0.1;k.vy*=-0.1;computePose(k);}
     if(k.weapon!==1&&k.pose.bB[1]<0&&!k.dead&&!(k.guard>0.3)){k.ay+=4*h;if(k.vy<0)k.vy=0;computePose(k);} // a crouch or lean pushed the tip under: lift it back out
-    const tv=sub(k.pose.bB,k.pbB),tl=len(tv);k.tipV=mulS(tv,1/h);k.tipSp=tl/h;if(ph&&ph.e&&k.weapon===0){const e=ph.e,c=Math.cos(k.yaw),sn=Math.sin(k.yaw);k.edge=norm([c*e[0]-sn*e[2],e[1],-sn*e[0]-c*e[2]]);}
+    const tv=sub(k.pose.bB,k.pbB),tl=len(tv);k.tipV=mulS(tv,1/h);k.tipSp=tl/h;if(k.tipSp<2.5||k.thr){k.swS=null;k.rest0=[k.ax,k.ay];}else if(!k.swS&&k.tipSp>4.5)k.swS=k.rest0||[k.ax,k.ay];if(ph&&ph.e&&k.weapon===0){const e=ph.e,c=Math.cos(k.yaw),sn=Math.sin(k.yaw);k.edge=norm([c*e[0]-sn*e[2],e[1],-sn*e[0]-c*e[2]]);}
     else if(k.tipSp>1.2&&!k.thr)k.edge=norm(lerp3(k.edge,mulS(tv,1/tl),Math.min(1,20*h)));
     if(subN%6===0){k.trail.push({a:lerp3(k.pose.bA,k.pose.bB,1-w.trail),b:k.pose.bB,s:k.tipSp,ch:k.charge});if(k.trail.length>10)k.trail.shift();}
   }
@@ -2184,13 +2229,27 @@ function lethalNear(A,D,h){
   return false;}
 // that moment: everything slows right down as the blow comes in, the colour drains, a heartbeat; if it does not finish them (it lands
 // short of it, is blocked, meets the other weapon) the speed comes back at once; if it does, the knockout's own slow motion follows
-let dSlowT=0,dSlow=null,dSlowCd=0;
+let dSlowT=0,dSlow=null,dSlowCd=0,bindHold=0;
 function lethalWatch(h){if(dSlowT>0&&dSlow){dSlow.miss=lethalNear(dSlow.A,dSlow.D,h)?0:(dSlow.miss||0)+1;if(dSlow.miss>=3)dSlowT=Math.min(dSlowT,0.2);return;} // it went past: back to speed
   if(REDUCED||practice||tut||dSlowT>0||time<dSlowCd)return;
-  for(const [A,D] of [[K[0],K[1]],[K[1],K[0]]])if(lethalNear(A,D,h)){dSlowT=0.85;dSlow={A,D,hp:D.hp};dSlowCd=time+2.5;grayT=Math.max(grayT,0.75);sfx.heart();crowdEv('ooh',0.7);buzz(D,[40,60,40],'hit');if(LOG)LOG.push(['dslow',A.i,D.hp|0]);return;}}
+  for(const [A,D] of [[K[0],K[1]],[K[1],K[0]]])if(lethalNear(A,D,h)){dSlowT=0.85;dSlow={A,D,hp:D.hp};dSlowCd=time+2.5;grayT=Math.max(grayT,0.75);sfx.heart();crowdEv('ooh',0.7);buzz(D,[40,60,40],'warn');if(LOG)LOG.push(['dslow',A.i,D.hp|0]);return;}}
 function deathScale(dt){if(dSlowT<=0)return 1;const s=dSlow;
   if(s&&state==='fight'&&(s.D.hp<s.hp||s.A.blockCd>0||s.A.hitCd>0||clashCd>0.2))dSlowT=Math.min(dSlowT,0.2);
   dSlowT-=dt;if(dSlowT<=0){dSlow=null;return 1;}return dSlowT>0.2?0.18:0.18+0.82*(1-dSlowT/0.2);}
+// which cut of the longsword art a swing is, from where it was drawn and where it is going (aim: x to the side, y up)
+//   존하우 (Zornhau): from above one shoulder, down and across; 쉴하우 (Schielhau): straight down from above the head
+function techOf(k){const s=k.swS;if(!s||k.thr||k.weapon===4)return null;const sx=Math.sign(s[0])||1;
+  if(s[1]>0.95&&Math.abs(s[0])<0.45&&k.vy<-3&&Math.abs(k.vx)<-k.vy*0.6)return 'schiel';
+  if(s[1]>0.7&&Math.abs(s[0])>0.25&&k.vy<-2&&k.vx*sx<-1.2)return 'zorn';
+  return null;}
+// 슈니트 (Schnitt): in the bind, the edge laid on the other and drawn back: a shallow cut that always goes in, guard or not
+function schnitt(k,o){if((k.cutCd||0)>0||k.dead||o.dead||k.dis||k.stag>0||!k.pose||!o.pose||k.weapon===4)return false;
+  let best=null;for(const hb of o.pose.hit){if(hb.p==='leg')continue;const r=segSeg(k.pose.bA,k.pose.bB,hb.a,hb.b),g=r[0]-hb.r;if(g<0.4&&(!best||g<best.g))best={g,hb,pt:r[3]};}
+  if(!best)return false;k.cutCd=1.2;const w=WEAPONS[k.weapon],part=PARTS[best.hb.p],dmg=Math.round(clamp(5+4*w.dmg,5,11)*(best.hb.p==='head'&&!o.helmOn?1.4:1));
+  o.hp=Math.max(0,o.hp-dmg);bleed(o,best.pt,dmg);o.flinch=Math.max(o.flinch,0.45);o.stun=Math.max(o.stun,0.15);poseDirty=true;quietT=0;knock(k,o,0.5);k.vx*=0.3;k.vy*=0.3;
+  sparks(best.pt,6,'red',2.2,0.026);sfx.hit(0.35,false);buzz(k,[40,20,50],'hit',dmg);buzz(o,60,'hurt',dmg);k.crowd=Math.min(100,k.crowd+10);
+  popMid(k.i,'슈니트!','act',0.9);popAt(k.i,best.pt,part.n+' -'+dmg,'dmg');popFix(o.i,'-'+dmg+' '+part.n+' (슈니트)');if(LOG)LOG.push(['tech',k.i,'슈니트',dmg]);
+  if(o.hp<=0&&state==='fight')knockOut(k,o);return true;}
 function updateFeet(k,dt){
   const M=k.pose.M,fw=k.lunge+k.ext,off=[[0.18,0,0.12-fw*0.2],[-0.18,0,-0.10-fw*0.9]];
   if(k.dead){k.feet=[mP(M,off[0]),mP(M,off[1])];return;}
@@ -2652,7 +2711,7 @@ function padStart(){if(padOk===null)padOk=!!navigator.getGamepads&&allows('gamep
 const H=1/360;
 function frame(ts){
   requestAnimationFrame(frame);
-  const now=ts/1000;let dt=Math.min(0.05,now-last);last=now;
+  const now=ts/1000;let dt=clamp(now-last,0,0.05);last=now; // never backwards (a clock that jumps back would blow the crowd's level up)
   if(NET.guest){frameGuest(dt);return;}
   padStart();
   if(state==='title'||paused)return;
@@ -2724,8 +2783,8 @@ let tut=null;
 const TUT=[
   {k:'A와 D를 번갈아 눌러 무기를 좌우 끝까지 움직여 보세요.',t:'오른쪽 무기 조이스틱을 좌우 끝까지 밀어 무기를 양쪽으로 움직여 보세요.',p:'폰을 좌우로 돌려 무기를 양쪽 끝까지 움직여 보세요.',ok:(k,t)=>{if(k.ax<-0.8)t.f.l=1;if(k.ax>0.8)t.f.r=1;return t.f.l&&t.f.r;}},
   {k:'Shift를 누른 채 W를 눌러 상대에게 다가가세요. 거리는 직접 맞춰야 합니다.',t:'왼쪽 이동 조이스틱의 ▲ 쪽을 눌러 상대에게 다가가세요. 거리는 직접 맞춰야 합니다.',p:'폰 화면 조이스틱 칸에 엄지를 대고 위로 밀어 상대에게 다가가세요(엄지가 닿은 곳에 조이스틱이 생깁니다).',ok:(k)=>Math.hypot(K[1].x-k.x,K[1].z-k.z)<1.7},
-  {k:'옆으로 베기: A를 눌러 무기를 옆으로 보냈다가 D로 휘둘러 맞혀 보세요.',t:'옆으로 베기: 무기 조이스틱을 옆으로 보냈다가 반대쪽으로 휘둘러 맞혀 보세요.',p:'옆으로 베기: 폰을 옆으로 뺐다가 휘둘러 상대를 맞혀 보세요.',ok:(k,t)=>t.ev.some(e=>e.i===0&&!e.thr)},
-  {k:'내려치기: W로 무기를 들었다가 S로 내려쳐 머리를 맞혀 보세요.',t:'내려치기: 무기 조이스틱을 위로 올렸다가 아래로 내려쳐 머리를 맞혀 보세요.',p:'내려치기: 폰을 위로 들었다가 내려쳐 머리를 맞혀 보세요.',ok:(k,t)=>t.ev.some(e=>e.i===0&&e.p==='head')},
+  {k:'옆으로 베기: A를 눌러 무기를 옆으로 보냈다가 D로 휘둘러 맞혀 보세요.',t:'옆으로 베기: 무기 쪽을 옆으로 휙 쓸어 맞혀 보세요(조이스틱으로 직접 휘둘러도 됩니다).',p:'옆으로 베기: 폰을 옆으로 뺐다가 휘둘러 상대를 맞혀 보세요.',ok:(k,t)=>t.ev.some(e=>e.i===0&&!e.thr)},
+  {k:'내려치기: W로 무기를 들었다가 S로 내려쳐 머리를 맞혀 보세요.',t:'내려치기: 무기 쪽을 아래로 휙 쓸어 머리를 맞혀 보세요.',p:'내려치기: 폰을 위로 들었다가 내려쳐 머리를 맞혀 보세요.',ok:(k,t)=>t.ev.some(e=>e.i===0&&e.p==='head')},
   {k:'크게 젖히기: W나 A를 길게 눌러 머리 뒤나 옆으로 크게 젖힌 뒤 휘두르면 더 셉니다. 그렇게 맞혀 보세요.',t:'크게 젖히기: 무기 조이스틱을 위나 옆 끝까지 잠깐 밀어 크게 젖힌 뒤 휘두르면 더 셉니다. 그렇게 맞혀 보세요.',p:'크게 젖히기: 칼끝을 머리 뒤나 어깨 뒤까지 넘겨 잠깐 버텼다가(무기가 금빛으로 차오릅니다) 휘두르면 더 셉니다. 그렇게 맞혀 보세요.',ok:(k,t)=>t.ev.some(e=>e.i===0&&e.ch>0.5)},
   {k:'찌르기: 칼을 앞으로 겨눈 채 Shift+W를 빠르게 두 번 눌러 앞으로 대시하세요.',t:'찌르기: 이동 조이스틱의 ▲를 빠르게 두 번 눌러 앞으로 대시하세요.',p:'찌르기: 폰을 칼끝 방향으로 짧고 빠르게 내지르세요.',ok:(k,t)=>{if(k.thr)t.f.th=1;return t.f.th;}},
   {k:'알아 두기: 빠르게 휘두를수록 셉니다. 머리는 1.8배, 팔·다리는 약하게 들어갑니다. 3판 2선승입니다.',t:'알아 두기: 빠르게 휘두를수록 셉니다. 머리는 1.8배, 팔·다리는 약하게 들어갑니다. 3판 2선승입니다.',p:'알아 두기: 빠르게 휘두를수록 셉니다. 머리는 1.8배, 팔·다리는 약하게 들어갑니다. 3판 2선승입니다.',ok:(k,t,dt)=>{t.f.r=(t.f.r||0)+dt;return t.f.r>6.5;}},
@@ -2866,7 +2925,14 @@ K.forEach(k=>{const tp=k.el.root.querySelector('.tpad'),off=()=>k.cpu;
     start(){k.pressAge=0;k.tdiagT=0;},
     move(x,y){k.tw=[x,y];const l=Math.hypot(x,y),a=Math.atan2(y,x)*180/PI,diag=l>0.75&&((a<-110&&a>-160)||(a>-70&&a<-20));
       if(diag){if(!k.tdiagT||k.tdiagS!==(x<0?-1:1)){k.tdiagT=performance.now();k.tdiagS=x<0?-1:1;}}else k.tdiagT=0;},
-    end(){k.tw=[0,0];k.tdiagT=0;}});});
+    end(){k.tw=[0,0];k.tdiagT=0;}});
+  // the weapon side, read as strokes (in screen pixels, wherever the finger lands): a quick sweep is a full cut that way, a tap is a thrust
+  {const zr=tp.querySelector('.tz.r');let fs=null;
+    zr.addEventListener('pointerdown',e=>{if(e.pointerType==='mouse'||off())return;fs={id:e.pointerId,t:performance.now(),x0:e.clientX,y0:e.clientY,dx:0,dy:0,m:0};});
+    zr.addEventListener('pointermove',e=>{if(!fs||e.pointerId!==fs.id)return;const dx=e.clientX-fs.x0,dy=fs.y0-e.clientY,m=Math.hypot(dx,dy);if(m>fs.m){fs.m=m;fs.dx=dx;fs.dy=dy;}});
+    const fe=e=>{if(!fs||e.pointerId!==fs.id)return;const s=fs;fs=null;const dt=(performance.now()-s.t)/1000,R=Math.max(36,Math.min(innerWidth,innerHeight)*0.12);
+      if(dt<0.3&&s.m>R)k.swReq=[s.dx/s.m,s.dy/s.m,clamp(s.m/R/Math.max(dt,0.04)/8,0.5,1.5)];else if(dt<0.22&&s.m<12)k.thrustReq='c';};
+    zr.addEventListener('pointerup',fe);zr.addEventListener('pointercancel',fe);}});
 stage.addEventListener('contextmenu',e=>e.preventDefault());
 $('helpBtn').addEventListener('click',()=>{$('help').hidden=false;$('helpClose').focus();});$('helpClose').addEventListener('click',()=>{$('help').hidden=true;$('helpBtn').focus();});
 $('notesBtn').addEventListener('click',()=>{$('notes').hidden=false;$('notesClose').focus();});$('notesClose').addEventListener('click',()=>{$('notes').hidden=true;$('notesBtn').focus();});
@@ -2944,7 +3010,7 @@ const NET_SKIP=new Set(['model','el','phone','ai','pose','keys','pad','mem','tap
   // the fight's own timers and counters: nothing the guest draws depends on them
   'stDelay','heatT','buzzT','hbT','hbLast','hbT2','carryT','shoveCd','staMsg','spMsg','bindHint','strain','pAsp','inBodyT','hurtT','brT','heldT','bodyT','cutT','qsCd','thrCd','hitCd','armCd','blockCd','hookCd','bashCd','travQ','wHold','wind','mix','miy','swingPaid','heavyPaid','chRel','pax','pay','vx','vy','kvx','kvz','tipV','bindT','hookT','bowPull','fallDust','gbT',
   // worked out again on the other side, or never looked at there
-  'ps','step','mv','cineT','staDelay','limpT','lastBy','regenT','stag','stun','shDown','capeA','skirtA','trav','turn','thr','bash','fhp','tdiag','mg','mgOn','gdT']);
+  'ps','step','mv','cineT','staDelay','limpT','lastBy','regenT','stag','stun','shDown','capeA','skirtA','trav','turn','thr','bash','fhp','tdiag','mg','mgOn','gdT','swS','rest0','bindAt','bindHint','cutCd','slReq','sw','swReq']);
 // how finely each changing number is sent (default a thousandth); countdowns below zero are sent as zero, so they stop changing
 const NET_Q={hp:0.1,sta:0.5,st:0.5,crowd:0.5,tipSp:0.1,shake:0.02,vig:0.02,flash:0.02,aura:0.02,zoom:0.02,fovB:0.02,charge:0.01,counter:0.1,spCd:0.05,bowCd:0.05,mvx:0.05,mvz:0.05,flHeat:0.02,disT:0.05,tele:0.02,bowD:0.01};
 const NET_T=new Set(['counter','spCd','bowCd','tele']);
@@ -2993,13 +3059,14 @@ setInterval(()=>{if(NET.host&&NET.conn&&(state==='title'||paused)){NET.sentT=0;N
   if(NET.guest||NET.host)netLobbyUi();},150);
 // ---- host: the guest's presses become knight 2's
 function netOnConn(c){if(NET.conn||!NET.host){try{c.send({t:'full'});}catch(_){}return;}
-  NET.conn=c;NET.full=1;NET.lastIn=performance.now();NET.qsN=NET.thN=NET.spN=NET.paN=0;netMeshes();K[1].net=true;K[1].cpu=false;setMode(false);
+  NET.conn=c;NET.full=1;NET.lastIn=performance.now();NET.qsN=NET.thN=NET.spN=NET.paN=NET.swN=0;netMeshes();K[1].net=true;K[1].cpu=false;setMode(false);
   c.on=d=>netHostMsg(d);c.onclose=()=>{if(NET.conn===c)netDrop('상대가 나갔어요');};netLobbyUi();sfx.tick&&sfx.tick();}
 function netHostMsg(d){if(!d)return;const k=K[1];NET.lastIn=performance.now();
   if(d.t==='in'){k.keys=Object.assign({u:0,d:0,l:0,r:0},d.k||{});k.tw=Array.isArray(d.tw)?d.tw.map(Number):[0,0];k.tm=Array.isArray(d.tm)?d.tm.map(Number):[0,0];
     k.tdiagT=d.tb?performance.now()-500:0;k.tdiagS=+d.bs||0;k.pad=d.pd&&Array.isArray(d.pd.w)?d.pd:null;
     if(d.qs&&d.qs[0]>NET.qsN){NET.qsN=d.qs[0];if(fightOn())k.qsReq=d.qs[1];}if(d.th&&d.th[0]>NET.thN){NET.thN=d.th[0];if(fightOn())k.thrustReq=d.th[1];}
-    if(d.sp>NET.spN){NET.spN=d.sp;if(fightOn())k.spReq=true;}if(d.pa>NET.paN){NET.paN=d.pa;k.pressAge=0;}}
+    if(d.sp>NET.spN){NET.spN=d.sp;if(fightOn())k.spReq=true;}if(d.pa>NET.paN){NET.paN=d.pa;k.pressAge=0;}
+    if(Array.isArray(d.sw)&&d.sw[0]>(NET.swN||0)){NET.swN=d.sw[0];if(fightOn()&&Array.isArray(d.sw[1]))k.swReq=d.sw[1].slice(0,3).map(v=>clamp(+v||0,-2,2));}}
   else if(d.t==='gw'){if(state==='title'){setWeapon(1,clamp(d.w|0,0,WEAPONS.length-1));netLobbyUi();}}
   else if(d.t==='bye')netDrop('상대가 나갔어요');}
 // ---- guest
@@ -3031,8 +3098,8 @@ function netApply(m){const g=m.g;
   if(m.gh){if(m.gh.r)ghosts=[];for(const u of m.gh.n)ghosts.push({M:u[0],t:u[1],i:u[2],w:u[3],big:!!u[4]});}
   if(m.e)netPlay(m.e);}
 function netSendInput(){if(!NET.conn)return;const now=performance.now();if(now-NET.inT<16)return;NET.inT=now;const k=K[1];
-  if(k.qsReq){NET.qsN++;NET.qsD=k.qsReq;k.qsReq=null;}if(k.thrustReq){NET.thN++;NET.thD=k.thrustReq;k.thrustReq=null;}if(k.spReq){NET.spN++;k.spReq=false;}if(k.pressAge===0)NET.paN++;k.pressAge=999;
-  try{NET.conn.send({t:'in',k:k.keys,tw:k.tw,tm:k.tm,tb:k.tdiagT&&now-k.tdiagT>120?1:0,bs:k.tdiagS||0,pd:k.pad?{w:k.pad.w,m:k.pad.m,blk:k.pad.blk,turn:k.pad.turn,th:k.pad.th}:null,qs:[NET.qsN,NET.qsD],th:[NET.thN,NET.thD],sp:NET.spN,pa:NET.paN});}catch(_){}}
+  if(k.qsReq){NET.qsN++;NET.qsD=k.qsReq;k.qsReq=null;}if(k.thrustReq){NET.thN++;NET.thD=k.thrustReq;k.thrustReq=null;}if(k.spReq){NET.spN++;k.spReq=false;}if(k.swReq){NET.swN=(NET.swN||0)+1;NET.swD=k.swReq;k.swReq=null;}if(k.pressAge===0)NET.paN++;k.pressAge=999;
+  try{NET.conn.send({t:'in',k:k.keys,tw:k.tw,tm:k.tm,tb:k.tdiagT&&now-k.tdiagT>120?1:0,bs:k.tdiagS||0,pd:k.pad?{w:k.pad.w,m:k.pad.m,blk:k.pad.blk,turn:k.pad.turn,th:k.pad.th}:null,qs:[NET.qsN,NET.qsD],th:[NET.thN,NET.thD],sw:[NET.swN||0,NET.swD||null],sp:NET.spN,pa:NET.paN});}catch(_){}}
 // the guest's frame: no simulation, only what is drawn moving between packets
 // smooth play on the guest: the knights are drawn a little behind the host's clock, between the two states either side of that moment,
 // so packets that come unevenly still give even motion; the guest's own knight is drawn closer to the newest state
@@ -3108,7 +3175,7 @@ function hostPeer(){
         let pp=id?K.findIndex(k=>k.phone&&k.phone.id===id):-1;if(pp<0)pp=NET.host||free(want)?want:free(1-want)?1-want:want;
         c.send({t:'slot',p:pp});const ph={c,id,tx:REST[0],ty:REST[1],mx:0,my:0,h:[0,0,0],last:0,seen:performance.now()};K[pp].phone=ph;
         ph.n=0;ph.rate=0;ph.rtt=-1;
-        c.on=d=>{if(!d)return;ph.seen=performance.now();ph.n++;if(d.t==='po'){ph.rtt=Math.round(performance.now()-d.ts);return;}if(d.t==='o'){let x=+d.x||0,y=+d.y||0;const l=Math.hypot(x/AX_SIDE,y/(y>0?AY_UP:1)),s=l>1?1/l:1;x*=s;y*=s;ph.tx=x;ph.ty=y;ph.vx=clamp(+d.vx||0,-40,40)*s;ph.vy=clamp(+d.vy||0,-40,40)*s;ph.tn=clamp(+d.tn||0,-1,1);ph.last=performance.now();ph.l=clamp(+d.l||0,-0.5,0.6);if(Array.isArray(d.e))ph.e=[+d.e[0]||0,+d.e[1]||0,+d.e[2]||0];if(Array.isArray(d.h))ph.h=[clamp(+d.h[0]||0,-0.4,0.4),clamp(+d.h[1]||0,-0.4,0.4),clamp(+d.h[2]||0,-0.4,0.4)];}else if(d.t==='th'){if(K[pp].bindT>0)ph.pushU=performance.now()+350;else K[pp].thrustReq='p';}else if(d.t==='pull'){const k=K[pp];if(k.weapon===4&&!k.bowPull&&k.bowCd<=0)k.bowPull={v:clamp(+d.v||0.8,0.3,1),t:0};else if(k.weapon===6&&k.hookT>0)k.hookReq=clamp(+d.v||0.7,0.3,1);}else if(d.t==='sal'){const k=K[pp];if(state==='intro'&&!k.saluted){k.saluted=true;buzz(k,[40,40,90],'salute');popFix(k.i,'경례!');sfx.tick();}}else if(d.t==='sp'){if(d.n==null||d.n!==ph.spN){ph.spN=d.n;K[pp].spReq=true;}}else if(d.t==='qs'){if(d.n!==ph.qsN&&'udlr'.includes(d.d)&&d.d.length===1){ph.qsN=d.n;K[pp].qsReq=d.d;}}else if(d.t==='rs'){if(tut&&tut.i>=TUT.length){toTitle();}else if(state==='title'||(state==='ko'&&!$('ko').hidden))startMatch();}else if(d.t==='m'){ph.mx=clamp(+d.x||0,-1,1);ph.my=clamp(+d.y||0,-1,1);}
+        c.on=d=>{if(!d)return;ph.seen=performance.now();ph.n++;if(d.t==='po'){ph.rtt=Math.round(performance.now()-d.ts);return;}if(d.t==='o'){let x=+d.x||0,y=+d.y||0;const l=Math.hypot(x/AX_SIDE,y/(y>0?AY_UP:1)),s=l>1?1/l:1;x*=s;y*=s;ph.tx=x;ph.ty=y;ph.vx=clamp(+d.vx||0,-40,40)*s;ph.vy=clamp(+d.vy||0,-40,40)*s;ph.tn=clamp(+d.tn||0,-1,1);ph.last=performance.now();ph.l=clamp(+d.l||0,-0.5,0.6);if(Array.isArray(d.e))ph.e=[+d.e[0]||0,+d.e[1]||0,+d.e[2]||0];if(Array.isArray(d.h))ph.h=[clamp(+d.h[0]||0,-0.4,0.4),clamp(+d.h[1]||0,-0.4,0.4),clamp(+d.h[2]||0,-0.4,0.4)];}else if(d.t==='th'){K[pp].thrustReq='p';}else if(d.t==='pull'){const k=K[pp];if(k.weapon===4&&!k.bowPull&&k.bowCd<=0)k.bowPull={v:clamp(+d.v||0.8,0.3,1),t:0};else if(k.weapon===6&&k.hookT>0)k.hookReq=clamp(+d.v||0.7,0.3,1);else if(k.weapon!==4&&(k.bindT>0||time-(k.bindAt||-9)<0.35))k.slReq=true;}else if(d.t==='sal'){const k=K[pp];if(state==='intro'&&!k.saluted){k.saluted=true;buzz(k,[40,40,90],'salute');popFix(k.i,'경례!');sfx.tick();}}else if(d.t==='sp'){if(d.n==null||d.n!==ph.spN){ph.spN=d.n;K[pp].spReq=true;}}else if(d.t==='qs'){if(d.n!==ph.qsN&&'udlr'.includes(d.d)&&d.d.length===1){ph.qsN=d.n;K[pp].qsReq=d.d;}}else if(d.t==='rs'){if(tut&&tut.i>=TUT.length){toTitle();}else if(state==='title'||(state==='ko'&&!$('ko').hidden))startMatch();}else if(d.t==='m'){ph.mx=clamp(+d.x||0,-1,1);ph.my=clamp(+d.y||0,-1,1);}
           else if(d.t==='dt'){if(d.n!==ph.dtN){ph.dtN=d.n;const k=K[pp];if(fightOn()&&spOk(k)&&k.spCd<=0&&!k.sp&&k.tele<=0)k.spReq=true;else k.qsReq='u';}} // two taps in place: the special when it is ready, otherwise a dash forward
           else if(d.n!=null&&d.n===ph.actN&&(d.t==='w'||d.t==='cpu'||d.t==='go')){} // a repeat of the same press
           else if(d.t==='w'){ph.actN=d.n;const w=+d.w;if(state==='title'&&w>=0&&w<WEAPONS.length)setWeapon(pp,w);phoneUi();}
